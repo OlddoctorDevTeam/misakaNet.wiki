@@ -1,7 +1,7 @@
 **If you don't know how to receive a meesage or send a meesage, please visit [this](https://github.com/OlddoctorDevTeam/misakaNet/wiki/For-Common-Sisters) and [this](https://github.com/OlddoctorDevTeam/misakaNet/wiki/For-Advanced-Sisters)**
 
 # What do you need?
-You need a server. Both personal computer with public IP and VPS are good choice. 
+You need a server. Both the personal computer with public IP and the VPS are good choice. 
 
 # What to do then?
 1. Install [node.js](https://nodejs.org) on your server.
