@@ -12,4 +12,17 @@ misaka20001position=https://example.com/misaka20001
 misakaKey=example
 ```
 The person who ask you to use this will give you these two things.
-*DO NOT forget https:// !*
+The misaka20001position is the URL of misakaNet server, and the misakaKey is your secret. **REMEMBER: DO NOT offer your misakaKey to others!**
+
+*DO NOT forget `https://`*
+
+# How to Enable Optional Features?
+1. picture show
+> This feature only works on Linux, and it depends on [FIM](https://www.nongnu.org/fbi-improved/), which you can install it by apt.
+> To enable it, you should configure like this:
+> ```
+> misaka20001position=https://example.com/misaka20001
+> misakaKey=example
+> enablePicture=true
+> ```
+> *By the way, if you have ways to make it work on Windows or make it better, please mail to me!*
