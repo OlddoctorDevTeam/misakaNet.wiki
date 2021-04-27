@@ -7,6 +7,26 @@ Send a HTTP POST to misaka20001 (Server URI) with header`misaka-key:(your misaka
 # You still don't know what to do?
 This is a exapmle in Node.js:
 ``` javascript
-let header = {
-
+let request = require("https").request("https://example.com/misakaNet", {
+    headers: {
+        "misaka-key": "example"
+    },
+    method:"POST"
+}, function (res) {
+    let response = "";
+    res.on("data", function(chunk) {
+        response += chunk;
+    });
+    res.on("end", function() {
+        response = JSON.parse(response);
+	if (!response.OK) {
+            console.error(response);
+        }
+    });
+});
+request.on("error", function(error) {
+    console.error(error);
+});
+request.write("This is a example");
+request.end();
 ```
