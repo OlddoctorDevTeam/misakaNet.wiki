@@ -1,5 +1,7 @@
 Welcome to the misakaNet wiki!
 
+中文用户请访问[这里](https://github.com/OlddoctorDevTeam/misakaNet/wiki/中文)
+
 For common sisters, please visit [this](https://github.com/OlddoctorDevTeam/misakaNet/wiki/For-Common-Sisters)
 
 For advanced sisters, please visit [this](https://github.com/OlddoctorDevTeam/misakaNet/wiki/For-Advanced-Sisters)
