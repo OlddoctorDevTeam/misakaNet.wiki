@@ -14,7 +14,10 @@ misaka20001position=https://example.com/misaka20001
 misakaKey=example
 ```
 The person who ask you to use this will give you these two things.
-The misaka20001position is the URL of misakaNet server, and the misakaKey is your secret. **REMEMBER: DO NOT offer your misakaKey to others!**
+
+If you want be a sisters without a guide, please mail [@Misaka19465](https://github.com/misaka19465), and you will get a misakaKey of our public server.
+
+**REMEMBER: DO NOT offer your misakaKey to others!**
 
 *DO NOT forget `https://`*
 
