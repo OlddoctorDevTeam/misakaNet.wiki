@@ -36,7 +36,7 @@ If you want be a sisters without a guide, please mail [@Misaka19465](https://git
 > please add a config`language=(one of supported language)`.
 > 
 > Supported language:
-> en    (English)
+> en    (English)  
 > zh-CN (Simplified Chinese)
 > 
 > If you want to translate, please copy the `en.js` at `interface/res/strings/` and rename to `language code + .js`
