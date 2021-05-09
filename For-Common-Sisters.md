@@ -23,19 +23,18 @@ If you want be a sisters without a guide, please mail [@Misaka19465](https://git
 
 # How to Enable Optional Features?
 1. Picture Show
-> This feature only works on Linux, and it depends on [FIM](https://www.nongnu.org/fbi-improved/), which you can install it by apt.
-> To enable it, you should add a config `enablePicture=true`.
+> This feature only works on Linux, and it depends on [FIM](https://www.nongnu.org/fbi-improved/), which you can install it by apt.  
+> To enable it, you should add a config `enablePicture=true`.  
 > *By the way, if you have ways to make it work on Windows or make it better, please mail to me!*
 
 2. Message Log
-> This feature will log every message you received.
+> This feature will log every message you received.  
 > To enable it, you should add a config `enableLog=true`.
 
 3. Multi-language
-> If you want to change the language which the misakaNet interface is displaying,
-> please add a config`language=(one of supported language)`.
+> If you want to change the language which the misakaNet interface is displaying, please add a config`language=(one of supported language)`.
 > 
-> Supported language:
+> Supported language:  
 > en    (English)  
 > zh-CN (Simplified Chinese)
 > 
