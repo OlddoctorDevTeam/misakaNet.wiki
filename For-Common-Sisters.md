@@ -30,3 +30,14 @@ If you want be a sisters without a guide, please mail [@Misaka19465](https://git
 2. Message Log
 > This feature will log every message you received.
 > To enable it, you should add a config `enableLog=true`.
+
+3. Multi-language
+> If you want to change the language which the misakaNet interface is displaying,
+> please add a config`language=(one of supported language)`.
+> 
+> Supported language:
+> en    (English)
+> zh-CN (Simplified Chinese)
+> 
+> If you want to translate, please copy the `en.js` at `interface/res/strings/` and rename to `language code + .js`
+> then translate sentences in the file. Finally, create a pull request.
